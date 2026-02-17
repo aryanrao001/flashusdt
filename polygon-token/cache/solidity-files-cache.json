@@ -1,0 +1,113 @@
+{
+  "_format": "hh-sol-cache-2",
+  "files": {
+    "D:\\Web-Loxic\\project37rsktrading\\polygon-token\\contracts\\mytoken.sol": {
+      "lastModificationDate": 1770636394614,
+      "contentHash": "cc61a5027a5b5cdb94577e9488f38e35",
+      "sourceName": "contracts/mytoken.sol",
+      "solcConfig": {
+        "version": "0.8.20",
+        "settings": {
+          "optimizer": {
+            "enabled": true,
+            "runs": 200
+          },
+          "evmVersion": "paris",
+          "outputSelection": {
+            "*": {
+              "*": [
+                "abi",
+                "evm.bytecode",
+                "evm.deployedBytecode",
+                "evm.methodIdentifiers",
+                "metadata"
+              ],
+              "": [
+                "ast"
+              ]
+            }
+          }
+        }
+      },
+      "imports": [],
+      "versionPragmas": [
+        "^0.8.20"
+      ],
+      "artifacts": [
+        "TestStableToken"
+      ]
+    },
+    "D:\\Web-Loxic\\project37rsktrading\\polygon-token\\contracts\\SimpleCappedToken.sol": {
+      "lastModificationDate": 1771068253574,
+      "contentHash": "51a788308512bdcddd78471c1d2b089d",
+      "sourceName": "contracts/SimpleCappedToken.sol",
+      "solcConfig": {
+        "version": "0.8.20",
+        "settings": {
+          "optimizer": {
+            "enabled": true,
+            "runs": 200
+          },
+          "evmVersion": "paris",
+          "outputSelection": {
+            "*": {
+              "*": [
+                "abi",
+                "evm.bytecode",
+                "evm.deployedBytecode",
+                "evm.methodIdentifiers",
+                "metadata"
+              ],
+              "": [
+                "ast"
+              ]
+            }
+          }
+        }
+      },
+      "imports": [],
+      "versionPragmas": [
+        "^0.8.20"
+      ],
+      "artifacts": [
+        "FlashUSDT"
+      ]
+    },
+    "D:\\Web-Loxic\\project37rsktrading\\polygon-token\\contracts\\SimpleCappedTokenBackup.sol": {
+      "lastModificationDate": 1771048953066,
+      "contentHash": "2f3fe8c33db6a4033a77fd2deac25828",
+      "sourceName": "contracts/SimpleCappedTokenBackup.sol",
+      "solcConfig": {
+        "version": "0.8.20",
+        "settings": {
+          "optimizer": {
+            "enabled": true,
+            "runs": 200
+          },
+          "evmVersion": "paris",
+          "outputSelection": {
+            "*": {
+              "*": [
+                "abi",
+                "evm.bytecode",
+                "evm.deployedBytecode",
+                "evm.methodIdentifiers",
+                "metadata"
+              ],
+              "": [
+                "ast"
+              ]
+            }
+          }
+        }
+      },
+      "imports": [],
+      "versionPragmas": [
+        "^0.8.20"
+      ],
+      "artifacts": [
+        "SimpleCappedToken"
+      ]
+    }
+  }
+}
